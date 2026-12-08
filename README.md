@@ -3,7 +3,8 @@ Prática 6 – Multitarefa e multinúcleo com FreeRTOS na ESP32
 SEL0337 – Projetos em Sistemas Embarcados · USP · Checkpoint 2
 
 Integrante	Nº USP
-PREENCHER	PREENCHER
+Gustavo Breda Coelho 14746742
+antonio rosa galindo 15440868
 1. Aplicação
 
 Controle de intensidade com alarme de nível. Um potenciômetro faz o papel de sensor analógico. O brilho de um LED acompanha a leitura por PWM e um buzzer é acionado quando o valor passa de 3700 (cerca de 90% do fundo de escala). Um botão habilita ou desabilita o buzzer, e o estado é exibido no monitor serial.
