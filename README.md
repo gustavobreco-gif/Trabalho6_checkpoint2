@@ -13,7 +13,6 @@ Controle de intensidade com alarme de nível. Um potenciômetro faz o papel de s
 
 ## 2. Esquemático
 
-![Esquemático no Wokwi](imagens/esquematico_wokwi.JPEEG)
 
 | Componente | Ligação na ESP32 | Função |
 |---|---|---|
