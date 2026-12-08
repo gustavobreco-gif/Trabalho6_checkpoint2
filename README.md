@@ -107,17 +107,12 @@ flowchart LR
 
 Vídeo (opcional): PREENCHER
 
-| Teste | Esperado | Observado |
-|---|---|---|
+| Teste | Esperado |
+|---|---|
 | Girar o potenciômetro | Brilho do LED varia |
 | Leitura acima de 3700 | Buzzer liga |
 | Pressionar o botão | Buzzer alterna entre habilitado e desabilitado |
 
 ## 6. Conclusão
 
-A aplicação foi dividida em aquisição e acionamento, executados em núcleos diferentes e ligados por uma fila, com o botão tratado por interrupção e notificação. PREENCHER: o que funcionou nos testes, dificuldades encontradas e melhorias.
-
-## Referências
-- Roteiro da Prática 6 – SEL0337
-- Documentação do FreeRTOS
-- Documentação da Espressif (Arduino-ESP32)
+A aplicação foi dividida em aquisição e acionamento, executados em núcleos diferentes e ligados por uma fila, com o botão tratado por interrupção e notificação.
