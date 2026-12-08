@@ -1,1 +1,59 @@
-
+{
+  "version": 1,
+  "author": "Gustavo Breda Coelho",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 104.3, "left": -134.6, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 116.8,
+      "left": 157.8,
+      "rotate": 180,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 99.95,
+      "left": 105.6,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -70.6,
+      "left": -96,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -64.8,
+      "left": 155.4,
+      "attrs": { "volume": "0.1" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "bz1:1", "esp:GND.2", "black", [ "v9.6", "h288" ] ],
+    [ "esp:19", "bz1:2", "red", [ "h0" ] ],
+    [ "esp:18", "r1:1", "green", [ "h0" ] ],
+    [ "r1:2", "led1:A", "green", [ "v0" ] ],
+    [ "led1:C", "esp:GND.2", "black", [ "v0" ] ],
+    [ "esp:3V3", "pot1:VCC", "red", [ "h-23.81", "v163.2", "h-67.2", "v-9.6" ] ],
+    [ "pot1:GND", "esp:GND.2", "black", [ "v86.4", "h336", "v-230.4", "h-19.2" ] ],
+    [ "esp:34", "pot1:SIG", "green", [ "h-43.01", "v144", "h-57.6", "v-9.6" ] ],
+    [ "btn1:1.r", "esp:GND.2", "green", [ "v0", "h125" ] ],
+    [ "esp:4", "btn1:2.l", "green", [ "h-206.36", "v-201.6" ] ]
+  ],
+  "dependencies": {}
+}
