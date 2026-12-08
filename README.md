@@ -105,17 +105,13 @@ flowchart LR
 
 ## 5. Montagem e resultados
 
-![Circuito em funcionamento](imagens/circuito_funcionando.jpg)
-
-![Monitor serial](imagens/terminal.png)
-
 Vídeo (opcional): PREENCHER
 
 | Teste | Esperado | Observado |
 |---|---|---|
-| Girar o potenciômetro | Brilho do LED varia | PREENCHER |
-| Leitura acima de 3700 | Buzzer liga | PREENCHER |
-| Pressionar o botão | Buzzer alterna entre habilitado e desabilitado | PREENCHER |
+| Girar o potenciômetro | Brilho do LED varia |
+| Leitura acima de 3700 | Buzzer liga |
+| Pressionar o botão | Buzzer alterna entre habilitado e desabilitado |
 
 ## 6. Conclusão
 
