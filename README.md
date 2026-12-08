@@ -60,7 +60,7 @@ Uma task se assemelha a uma thread, pois compartilha memória e exige sincroniza
 
 ## 4. Programa
 
-Código completo: [`pratica6_freertos.ino`]pratica6_freertos.ino (Arduino-ESP32 3.x, serial em 115200).
+Código completo: [`pratica6_freertos.ino`] (Arduino-ESP32 3.x, serial em 115200).
 
 **Criação das tasks** (função, nome, pilha em bytes, parâmetro, prioridade, handle, núcleo):
 
