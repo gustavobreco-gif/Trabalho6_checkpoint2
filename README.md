@@ -105,9 +105,8 @@ flowchart LR
 
 ## 5. Montagem e resultados
 
-Vídeo (opcional): PREENCHER
 
-| Teste | Esperado |
+| Teste | Resultado |
 |---|---|
 | Girar o potenciômetro | Brilho do LED varia |
 | Leitura acima de 3700 | Buzzer liga |
